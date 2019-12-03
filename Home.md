@@ -8,7 +8,7 @@ Lo que hace nuestro proyecto es lo siguiente:
 
 2.	Proyecto: incluir el diagrama de flujo en la entrega uno además de describir cada una de las clases incluidas, su propósito y descripción de sus métodos y variables 
 
-![Diagrama de Flujo](https://pin.it/jiavhj7dsbvpvu)
+![Diagrama de Flujo](https://www.pinterest.com.mx/pin/688136018048656145/feedback/?invite_code=2b4e824dbf524bc2857856cb0f6c6c91&sender_id=688136155471897057)
 
 Clases: Se inicia entrando en la configuración donde lee y le pregunta al usuario cual es la acción que tomara, una vez el usuario tome la decisión, cualquiera de las 4 opciones ya sea ver el newsfeed, Wall, publicar un estado o un link obtendrá los datos de cada uno de ellos, así mismo imprimiendo los resultados, se guardara en una base de datos y cargándola en un log y finalmente se dará como fin de la aplicación.
  
